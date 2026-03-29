@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Body Background - Pink Polka Dots */
+body {
+    background-color: #ffe4ec;
+    background-image: radial-gradient(white 8%, transparent 9%);
+    background-size: 30px 30px;
+    background-attachment: fixed;
+    color: #111;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 2em;
+    z-index: 1000;
+}
+
+.nav-logo {
+    font-weight: 700;
+    color: #000;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5em;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #f4c542;
+}
+
+/* Hero Section */
+.hero {
+    margin-top: 90px;
+    background-color: rgba(255,255,255,0.85);
+    padding: 4em 2em;
+    text-align: center;
+    border-radius: 8px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-text h1 {
+    font-size: 1.8em;
+    margin-bottom: 0.3em;
+    color: #000;
+}
+
+.highlight {
+    color: #f4c542;
+}
+
+.email-link {
+    color: #000;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.email-link:hover {
+    color: #f4c542;
+}
+
+/* Sections */
+section {
+    padding: 3em 2em;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: rgba(255,255,255,0.85);
+    border-radius: 8px;
+    margin-top: 2em;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 1.2em;
+    color: #111;
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    justify-content: center;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-left: 4px solid #f4c542;
+    padding: 1.5em;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Education */
+.edu-item {
+    margin-bottom: 1em;
+    line-height: 1.5em;
+}
+
+/* Skills */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    list-style: none;
+}
+
+.skills-list li {
+    background-color: #f4c542;
+    color: #000;
+    padding: 0.5em 1em;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Contact */
+.contact a {
+    color: #000;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: #f4c542;
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+    font-size: 0.9em;
+    margin-top: 3em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
